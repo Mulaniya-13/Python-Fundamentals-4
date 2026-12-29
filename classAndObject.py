@@ -1,7 +1,7 @@
 class Student:
-    subject = "Python"
-    college = "ABC College"
-    year = 2026
+    subject = "Python" #Class properties/attributes
+    college = "ABC College" #class properties/attributes
+    year = 2026   #class properties/attributes
 
 student1 = Student()
 student2 = Student()
